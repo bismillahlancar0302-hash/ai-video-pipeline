@@ -4,7 +4,7 @@
  import sys
  BOT_TOKEN = os.environ.get("TELEGRAM_TOKEN")
  # Ganti dengan nomor ID Telegram kamu
- CHAT_ID = os.environ.get("CHAT_ID", "ISI_ID_KAMU_DI_SINI")
+ CHAT_ID = os.environ.get("CHAT_ID", "7671539526")
  def send_to_telegram(content_id, title):
      """Kirim naskah ke Telegram dengan tombol pilihan"""
      text = f"""🔍 NASKAH SIAP DIPERIKSA
